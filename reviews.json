@@ -1,0 +1,31 @@
+{
+  "google_rating": "4.7/5",
+  "total_reviews": "Based on Google visitors' feedback",
+  "reviews": [
+    {
+      "author": "Google Visitor",
+      "rating": 5,
+      "text": "Delicious food, friendly helpful and kind staff. Great place for breakfast!",
+      "date": "2024"
+    },
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Excellent coffee and fresh bread rolls. The Turkish-German fusion menu is wonderful.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 4,
+      "text": "Good pizza and great atmosphere. Perfect spot for working on laptop. Opens very early which is convenient!",
+      "date": "2024"
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "breakfast": {
+    "category": "Frühstück (Breakfast)",
+    "price_range": "€10-20 per person",
+    "items": [
+      {
+        "name": "Klassisches Frühstück",
+        "description": "Fresh bread rolls, butter, jam, cheese, and coffee",
+        "price": "€12"
+      },
+      {
+        "name": "Turkish Breakfast",
+        "description": "Traditional Turkish breakfast with olives, cheese, tomatoes, cucumber, and tea",
+        "price": "€15"
+      }
+    ]
+  },
+  "coffee_tea": {
+    "category": "Kaffee & Tee",
+    "items": [
+      {
+        "name": "Espresso",
+        "price": "€2.50"
+      },
+      {
+        "name": "Cappuccino",
+        "price": "€3.50"
+      },
+      {
+        "name": "Latte Macchiato",
+        "price": "€3.80"
+      },
+      {
+        "name": "Turkish Coffee",
+        "price": "€3.00"
+      },
+      {
+        "name": "Tea Selection",
+        "description": "Large selection of tea varieties",
+        "price": "€2.50-€4.00"
+      }
+    ]
+  },
+  "snacks": {
+    "category": "Snacks & Light Meals",
+    "price_range": "€1-10 per person",
+    "items": [
+      {
+        "name": "Börek",
+        "description": "Traditional Turkish pastry with cheese or spinach",
+        "price": "€4.50"
+      },
+      {
+        "name": "Sandwiches",
+        "description": "Fresh sandwiches with various fillings",
+        "price": "€5-7"
+      },
+      {
+        "name": "Pide",
+        "description": "Turkish flatbread pizza with various toppings",
+        "price": "€8-10"
+      },
+      {
+        "name": "Bouletten",
+        "description": "Traditional German meatballs",
+        "price": "€6"
+      },
+      {
+        "name": "Currywurst",
+        "description": "Classic Berlin currywurst",
+        "price": "€5.50"
+      },
+      {
+        "name": "Pizza",
+        "description": "Homemade pizza varieties",
+        "price": "€7-10"
+      }
+    ]
+  },
+  "specialties": [
+    "German & Turkish cuisine fusion",
+    "Vegetarian menu available",
+    "Fresh baked goods daily",
+    "Early morning opening (from 04:00)"
+  ]
+}
